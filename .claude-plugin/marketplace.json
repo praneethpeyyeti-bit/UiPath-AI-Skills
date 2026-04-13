@@ -12,6 +12,13 @@
       "source": "./",
       "strict": false,
       "skills": ["./uipath-core"]
+    },
+    {
+      "name": "uipath-codereview",
+      "description": "UiPath project code review — validate .xaml/.cs workflows against 65+ lint rules, architecture rules, and best practices. Auto-fix deterministic violations.",
+      "source": "./",
+      "strict": false,
+      "skills": ["./uipath-codereview"]
     }
   ]
 }
