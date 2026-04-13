@@ -1,0 +1,9 @@
+{
+  "name": "uipath-codereview",
+  "description": "UiPath project code review — validate .xaml/.cs workflows against 65+ lint rules, architecture rules, and best practices. Auto-fix deterministic violations.",
+  "version": "1.0.0",
+  "author": {
+    "name": "praneethpeyyeti-bit"
+  },
+  "skills": ["./uipath-codereview"]
+}
